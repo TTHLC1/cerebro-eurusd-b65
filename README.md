@@ -28,6 +28,8 @@ Todo lo demás (configuración, modo demo, cómo leer el panel) está en la guí
 
 Solo tiene 5 ajustes: **riesgo por operación (%)**, **lote fijo**, **modo demo** (funciona igual pero sin abrir órdenes), **mostrar panel** y **número mágico**. El sufijo de los pares y la hora del servidor se detectan solos.
 
+**Caducidad:** esta versión funciona hasta el **31/12/2027**. Desde 30 días antes el panel te avisa, y a partir de esa fecha deja de abrir operaciones nuevas (las que tenga abiertas las sigue hasta su TP o SL). La versión nueva estará en el canal.
+
 ## El backtest
 
 Desde octubre de 2010, cuando el cerebro empieza a decidir, con un 1 % de riesgo por operación y costes incluidos:
